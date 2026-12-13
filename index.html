@@ -1,0 +1,70 @@
+
+<
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نبراس |NEBRAS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>نبراس |NEBRAS 💜</h1>
+    <p>كل بداية صغيرة بتفرق.</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>أهلًا بيك! 👋</h2>
+        <p>إيه اللي موقفك عن المذاكرة النهارده؟</p>
+
+        <div class="problems">
+            <button data-problem="start">مش عارف أبدأ منين</button>
+            <button data-problem="phone">الموبايل مشتتني</button>
+            <button data-problem="motivation">مش عندي رغبة أبدأ</button>
+            <button data-problem="time">وقتي مش مكفي</button>
+        </div>
+    </section>
+
+    <section id="workspace" class="workspace" hidden>
+        <div class="section-heading">
+            <h2 id="tool-title">ابدأ خطوتك الأولى</h2>
+            <button id="back-button" class="back-button">رجوع</button>
+        </div>
+
+        <div id="tool-content"></div>
+    </section>
+
+    <section class="progress-card">
+        <h2>إنجازاتك 🌟</h2>
+        <p>المهام التي أنجزتها: <strong id="completed-count">0</strong></p>
+        <p>المهام المتبقية: <strong id="remaining-count">0</strong></p>
+    </section>
+
+    <section class="tasks-card">
+        <h2>مهامي 📚</h2>
+
+        <input id="task-input" type="text"
+            placeholder="اكتب مهمة تريد إنجازها">
+
+        <select id="priority">
+            <option value="عالية">أولوية عالية</option>
+            <option value="متوسطة">أولوية متوسطة</option>
+            <option value="منخفضة">أولوية منخفضة</option>
+        </select>
+
+        <button id="add-task">أضف المهمة</button>
+
+        <ul id="task-list"></ul>
+    </section>
+</main>
+
+<footer>
+    <p>خطوة صغيرة النهارده، تقدم كبير بكرة 💜</p>
+</footer>
+
+<script src="Script.js"></script>
+</body>
+</html>
